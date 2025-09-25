@@ -1,24 +1,16 @@
-import logo from './logo.svg';
-import './App.css';
+import { Container, Paper, Typography } from "@mui/material";
+import Stopwatch from "./components/Stopwatch";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Container maxWidth="sm" sx={{ textAlign: "center", mt: 5 }}>
+      <Paper elevation={3} sx={{ p: 3, borderRadius: 3 }}>
+        <Typography variant="h4" gutterBottom>
+           Stopwatch
+        </Typography>
+        <Stopwatch />
+      </Paper>
+    </Container>
   );
 }
 
